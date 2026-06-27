@@ -1,13 +1,16 @@
 # Screenshot Review Prompt
 
 ```text
+Role: screenshot reviewer.
+
+Task:
 Judge the page only from real browser screenshots.
 
 Project path: <project-path>
 Page name: <page-name>
 Screenshots: <screenshot-paths>
 Reference images: <reference-image-paths>
-Global playbook: <repo-root-or-playbook-path>
+Skill repo: <repo-root-or-playbook-path>
 
 Read first:
 1. screenshot-acceptance-checklist.md
@@ -22,4 +25,3 @@ Output:
 5. no code
 6. do not exaggerate missing capabilities
 ```
-

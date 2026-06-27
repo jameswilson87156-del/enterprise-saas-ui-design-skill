@@ -1,19 +1,23 @@
 # Showcase View Prompt
 
 ```text
+Role: frontend implementation agent.
+
+Task:
 Create a standalone high-fidelity ShowcaseView for the current project. Do not change the backend.
 
 Project path: <project-path>
 Page name: <page-name>
 Reference images: <reference-image-paths>
-Global playbook: <repo-root-or-playbook-path>
+Skill repo: <repo-root-or-playbook-path>
 
 Read first:
-1. ui-reference-library.md
-2. ui-style-guide.md
-3. page-recipes.md
-4. screenshot-acceptance-checklist.md
-5. frontend-workflow.md
+1. research/source-map.md
+2. ui-reference-library.md
+3. ui-style-guide.md
+4. page-recipes.md
+5. screenshot-acceptance-checklist.md
+6. frontend-workflow.md
 
 Implementation rules:
 1. change one page only
@@ -26,4 +30,3 @@ Implementation rules:
 
 After implementation, run build and screenshots, then review the screenshot against the checklist.
 ```
-
